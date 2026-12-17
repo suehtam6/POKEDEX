@@ -45,6 +45,24 @@ app/src/main/java/com/example/pokedex/
 ```
 ---
 
+
+## Download (APK)
+
+Você pode baixar e testar o aplicativo diretamente no seu celular Android, sem precisar da Play Store:
+
+- **[Baixar Pokédex v1.0.0 (.apk)](https://github.com/suehtam6/POKEDEX/releases/download/v1.0.0/pokedex.apk)**
+
+Ou escaneie o QR Code abaixo com a câmera do celular:
+
+![QR Code para download do APK da Pokédex](docs/qr-code.png)
+
+> **Aviso de instalação:** Como o app não vem da Play Store, ao abrir o arquivo baixado o Android pode pedir permissão uma única vez para **instalar apps de fontes desconhecidas**. Basta confirmar e concluir a instalação.
+
+
+
+
+---
+
 ## Como Executar
 
 Clone o repositório e abra o projeto no Android Studio.
