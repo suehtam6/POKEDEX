@@ -54,7 +54,9 @@ Você pode baixar e testar o aplicativo diretamente no seu celular Android, sem 
 
 Ou escaneie o QR Code abaixo com a câmera do celular:
 
-![QR Code para download do APK da Pokédex](docs/qr-code.png)
+<p align="center">
+  <img src="docs/qr-code.png" alt="QR Code para download do APK da Pokédex" width="200" />
+</p>
 
 > **Aviso de instalação:** Como o app não vem da Play Store, ao abrir o arquivo baixado o Android pode pedir permissão uma única vez para **instalar apps de fontes desconhecidas**. Basta confirmar e concluir a instalação.
 
