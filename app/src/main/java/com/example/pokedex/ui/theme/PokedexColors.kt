@@ -10,15 +10,14 @@ data class TypeColorScheme(
 )
 
 object PokedexColors {
-    // Superfícies Light
+
     val Surface = Color(0xFFFAF9F6)
     val SurfaceLowest = Color(0xFFFFFFFF)
     val SurfaceLow = Color(0xFFF4F2ED)
-    val OnSurface = Color(0xFF18181B)
+    val OnSurface = Color(0xFF0E0E0E)
     val OnSurfaceVariant = Color(0xFF52525B)
     val OutlineVariant = Color(0xFFE4E4E7)
 
-    // Cores por Tipo (18 tipos oficiais)
     val Fire = TypeColorScheme(Color(0xFFC2410C), Color.White, Color(0xFFFFF7ED), Color(0xFF7C2D12))
     val Electric = TypeColorScheme(Color(0xFFFACC15), Color(0xFF422006), Color(0xFFFEFCE8), Color(0xFF713F12))
     val Water = TypeColorScheme(Color(0xFF1D4ED8), Color.White, Color(0xFFEFF6FF), Color(0xFF1E3A8A))

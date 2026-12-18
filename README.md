@@ -50,7 +50,7 @@ app/src/main/java/com/example/pokedex/
 
 Você pode baixar e testar o aplicativo diretamente no seu celular Android, sem precisar da Play Store:
 
-- **[Baixar Pokédex v1.0.0 (.apk)](https://github.com/suehtam6/POKEDEX/releases/download/v1.0.0/pokedex.apk)**
+- **[Baixar Pokédex v1.0.1 (.apk)](https://github.com/suehtam6/POKEDEX/releases/download/v1.0.1/pokedexV1.0.1.apk)**
 
 Ou escaneie o QR Code abaixo com a câmera do celular:
 

@@ -75,7 +75,7 @@ fun IniciarPokedex(
     val selectedTeamId by viewModel.selectedTeamId.collectAsState()
     val teamFeedbackMessage by viewModel.teamFeedbackMessage.collectAsState()
 
-    var selectedTab by remember { mutableIntStateOf(0) } // 0 = Explorar, 1 = Favoritos
+    var selectedTab by remember { mutableIntStateOf(0) }
     var selectedType by remember { mutableStateOf("Todos") }
     var showTeamSheet by remember { mutableStateOf(false) }
 
@@ -573,7 +573,10 @@ fun FiltroGeracaoChip(
     }
 
     if (mostrarSheet) {
-        ModalBottomSheet(onDismissRequest = { mostrarSheet = false }) {
+        ModalBottomSheet(onDismissRequest = { mostrarSheet = false },
+            containerColor = Color.White,
+            contentColor = Color(0xFF1A1A1A))
+        {
             LazyColumn(modifier = Modifier.padding(bottom = 24.dp)) {
                 items(Generation.entries) { geracao ->
                     val isCurrent = geracao == geracaoSelecionada
